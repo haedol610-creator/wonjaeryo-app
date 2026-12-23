@@ -1,0 +1,762 @@
+{
+  "formatVersion": 1,
+  "tableVersion": "2026-12-03.5",
+  "compiledAt": "2026-12-03",
+  "compiledBy": "claude-session",
+  "sources": [
+    {
+      "id": "kamis-wholesale-rice",
+      "title": "KAMIS 도매가격 기간별 조회 — 쌀 20kg 상품, 중도매인 2026 연평균 60,334원",
+      "url": "https://www.kamis.or.kr/customer/price/wholesale/period.do",
+      "checkedAt": "2026-11-29",
+      "sourceType": "공공 도매"
+    },
+    {
+      "id": "kamis-retail-rice",
+      "title": "KAMIS 소매가격 기간별 조회 — 쌀 20kg 상품, 2026 연평균 62,297원",
+      "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/period.do",
+      "checkedAt": "2026-11-29",
+      "sourceType": "공공 소매"
+    },
+    {
+      "id": "foodspring-tuna-1880",
+      "title": "식봄 — 동원 참치캔 1.88kg 판매가 23,160원 (쿠폰가·배송비 제외)",
+      "url": "https://www.foodspring.co.kr/goods/detail/459066",
+      "checkedAt": "2026-11-29",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "11st-tuna-150x12",
+      "title": "11번가 — 동원 라이트스탠다드 150g 12캔 26,900원 (공식, 배송비 별도), 고형량 119g 표기",
+      "url": "https://catalog.11st.co.kr/pc/372031214?sortCds=DLV_INCLUDE&poc=pc",
+      "checkedAt": "2026-11-29",
+      "sourceType": "소매 몰"
+    },
+    {
+      "id": "dongwonmall-tuna-150",
+      "title": "동원몰 — 동원 라이트스탠다드 150g 낱캔 비회원가 3,280원",
+      "url": "https://www.dongwonmall.com/product/detail.do?productId=000002155",
+      "checkedAt": "2026-11-29",
+      "sourceType": "소매 몰"
+    },
+    {
+      "id": "danawa-mayo-3200",
+      "title": "다나와 — 오뚜기 골드 마요네즈 3.2kg 온라인 최저 12,190원",
+      "url": "https://prod.danawa.com/info/?pcode=3628791",
+      "checkedAt": "2026-11-29",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "newsway-mayo-3200",
+      "title": "뉴스웨이 — 오뚜기 마요네즈 2026.8 인상 후 3.2kg 공급가 13,600원",
+      "url": "https://newsway.co.kr/news/view?ud=2026072909291294741",
+      "checkedAt": "2026-11-29",
+      "sourceType": "기타"
+    },
+    {
+      "id": "pricego-mayo-500",
+      "title": "한국소비자원 참가격 — 오뚜기 골드 마요네즈 500g 평균 7,295원",
+      "url": "https://price.go.kr/tprice/portal/board/boardInfoDetail.do?actionType=read&boardSeq=38752&boardTypeCode=010703000&menuId=MP010027&topMenuId=MP010000",
+      "checkedAt": "2026-11-29",
+      "sourceType": "공공 소매"
+    },
+    {
+      "id": "hankyung-laver-100",
+      "title": "한국경제 (KAMIS 기반) — 마른김 1속(100장) 10,200원, 2026.8.28",
+      "url": "https://www.hankyung.com/article/2026090173281",
+      "checkedAt": "2026-11-29",
+      "sourceType": "공공 도매"
+    },
+    {
+      "id": "kamis-retail-laver",
+      "title": "KAMIS 소매가격 — 마른김 10장 1,423원 (2026 평균)",
+      "url": "https://www.kamis.or.kr/customer/price/agricultureRetail/catalogue.do",
+      "checkedAt": "2026-11-29",
+      "sourceType": "공공 소매"
+    },
+    {
+      "id": "laver-sheet-weight",
+      "title": "11번가 하양마트 \"다양한 마른김 모음\" 상품 중량 안내 (100장 기준, ±10%): 재래김 약 230~240g, 김밥김 약 250~260g (파래김 160~200g, 곱창돌김 360~380g 등 종류별 차이 큼). 사용자가 상품 페이지에서 직접 확인",
+      "url": "https://www.11st.co.kr/products/10596951",
+      "checkedAt": "2026-12-03",
+      "sourceType": "소매 몰"
+    },
+    {
+      "id": "codex-210-density",
+      "title": "Codex Standard for Named Vegetable Oils (CODEX-STAN 210-1999) Table 2 상대밀도(20°C/물 20°C): 대두유 0.919–0.925, 참깨유 0.915–0.924 — 상대밀도(20°C 물 대비)를 g/mL로 근사해 사용 (20°C 물 ≈ 0.998 g/mL라 0.2% 이내 차이)",
+      "url": "https://www.fao.org/4/y2774e/y2774e04.htm",
+      "checkedAt": "2026-12-03",
+      "sourceType": "규정"
+    },
+    {
+      "id": "fs-soyoil-450990",
+      "title": "식봄 — 맑고 깨끗한 콩식용유 18L 판매가 48,930원 (88에프앤비, 쿠폰·배송비 제외)",
+      "url": "https://www.foodspring.co.kr/goods/detail/450990",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "fs-soyoil-971256",
+      "title": "식봄 — 유맥 순 콩식용유 18L 판매가 54,600원 (곳간마켓, 쿠폰·배송비 제외)",
+      "url": "https://www.foodspring.co.kr/goods/detail/971256",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "dn-soyoil-1754865",
+      "title": "다나와 — 백설 콩기름 1.8L 최저가 4,720원 (옥션, 배송비 4,000원 별도)",
+      "url": "https://prod.danawa.com/info/?pcode=1754865",
+      "checkedAt": "2026-12-03",
+      "sourceType": "소매 몰"
+    },
+    {
+      "id": "fs-sugar-730969",
+      "title": "식봄 — 백설 하얀설탕 15kg 판매가 25,500원 (맛담담)",
+      "url": "https://www.foodspring.co.kr/goods/detail/730969",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "dn-sugar-1709709",
+      "title": "다나와 — 백설 하얀설탕 1kg 최저가 1,910원 (11번가, 배송비 3,000원 별도)",
+      "url": "https://prod.danawa.com/info/?pcode=1709709",
+      "checkedAt": "2026-12-03",
+      "sourceType": "소매 몰"
+    },
+    {
+      "id": "fs-salt-459036",
+      "title": "식봄 — 한주 소금 본 일반입자 3kg 판매가 5,950원 (싼대로마트). 페이지에는 소금 종류 표기 없음, 검색 결과 제목에 '정제소금 1급'",
+      "url": "https://www.foodspring.co.kr/goods/detail/459036",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "dn-salt-3602056",
+      "title": "다나와 — 백설 꽃소금 1kg 최저가 1,480원 (11번가, 배송비 3,500원 별도)",
+      "url": "https://prod.danawa.com/info/?pcode=3602056",
+      "checkedAt": "2026-12-03",
+      "sourceType": "소매 몰"
+    },
+    {
+      "id": "fs-sesameoil-945077",
+      "title": "식봄 — 정성식품 고소한 참기름 1.8L 판매가 16,000원 ((유)마한푸드시스템)",
+      "url": "https://www.foodspring.co.kr/goods/detail/945077",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "dn-sesameoil-434432",
+      "title": "다나와 — 오뚜기 고소한 참기름 320ml 최저가 8,503원 (SSG.COM, 배송비 3,000원 별도)",
+      "url": "https://prod.danawa.com/info/?pcode=434432",
+      "checkedAt": "2026-12-03",
+      "sourceType": "소매 몰"
+    },
+    {
+      "id": "fs-perilla-592597",
+      "title": "식봄 — 가득찬식품 들기름100% 1.8L 판매가 23,000원, 규격란 '1.8L / 1개 / 1.8kg' ((주)달인식자재)",
+      "url": "https://www.foodspring.co.kr/goods/detail/592597",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "fs-milk-494371",
+      "title": "식봄 — 서울우유 연유(튜브 500g) 판매가 4,660원 (CJ프레시웨이, '구매불가' 표시, 가당 여부 표기 없음)",
+      "url": "https://www.foodspring.co.kr/goods/detail/494371",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "dn-milk-3242648",
+      "title": "다나와 — 매일유업 연유 500g 최저가 5,590원 (11번가, 배송비 3,000원 별도, 가격갱신일 2026.10.09)",
+      "url": "https://prod.danawa.com/info/?pcode=3242648",
+      "checkedAt": "2026-12-03",
+      "sourceType": "소매 몰"
+    },
+    {
+      "id": "fs-vinegar-449980",
+      "title": "식봄 — 오뚜기 양조식초 18L 판매가 17,000원, 규격란 '18L / 18kg' (융진상사)",
+      "url": "https://www.foodspring.co.kr/goods/detail/449980",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "fs-sesame-18378",
+      "title": "식봄 — 볶음참깨(진성 1kg) 판매가 19,970원 (더착한푸드몰)",
+      "url": "https://www.foodspring.co.kr/goods/detail/18378",
+      "checkedAt": "2026-12-03",
+      "sourceType": "B2B 몰"
+    },
+    {
+      "id": "dn-sesame-3622843",
+      "title": "다나와 — 오뚜기 옛날 볶음참깨 200g 4,462원 (배민상회, 배송비 3,000원 별도)",
+      "url": "https://prod.danawa.com/info/?pcode=3622843",
+      "checkedAt": "2026-12-03",
+      "sourceType": "소매 몰"
+    }
+  ],
+  "entries": [
+    {
+      "id": "rice-wholesale",
+      "material": "쌀",
+      "matchNames": [
+        "쌀"
+      ],
+      "tradeState": "생쌀",
+      "basis": "도매",
+      "sourceType": "공공 도매",
+      "low": {
+        "price": 60334,
+        "quantity": 20,
+        "unit": "kg",
+        "grade": "상품",
+        "tradeState": "생쌀",
+        "sourceId": "kamis-wholesale-rice"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude·Codex 웹 확인 (docs/05)",
+      "note": "2026 연평균. 11월 값으로 교체 예정"
+    },
+    {
+      "id": "rice-retail",
+      "material": "쌀",
+      "matchNames": [
+        "쌀"
+      ],
+      "tradeState": "생쌀",
+      "basis": "소매",
+      "sourceType": "공공 소매",
+      "low": {
+        "price": 62297,
+        "quantity": 20,
+        "unit": "kg",
+        "grade": "상품",
+        "tradeState": "생쌀",
+        "sourceId": "kamis-retail-rice"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude·Codex 웹 확인 (docs/05)",
+      "note": "2026 연평균"
+    },
+    {
+      "id": "tuna-can-wholesale",
+      "material": "참치캔(기름담금)",
+      "matchNames": [
+        "참치",
+        "기타수산물가공품"
+      ],
+      "tradeState": "기름담금 참치캔(총 내용량)",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "kFactorId": "k-tuna-solids",
+      "low": {
+        "price": 23160,
+        "quantity": 1880,
+        "unit": "g",
+        "tradeState": "기름담금 참치캔(총 내용량)",
+        "sourceId": "foodspring-tuna-1880"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Codex 웹 확인 (docs/05)",
+      "note": "docs/05의 상한(G마켓 33,080원)은 URL이 기록되지 않아 제외 (출처 원칙)"
+    },
+    {
+      "id": "tuna-can-retail",
+      "material": "참치캔(기름담금)",
+      "matchNames": [
+        "참치",
+        "기타수산물가공품"
+      ],
+      "tradeState": "기름담금 참치캔(총 내용량)",
+      "basis": "소매",
+      "sourceType": "소매 몰",
+      "kFactorId": "k-tuna-solids",
+      "low": {
+        "price": 26900,
+        "quantity": 1800,
+        "unit": "g",
+        "tradeState": "기름담금 참치캔(총 내용량)",
+        "sourceId": "11st-tuna-150x12"
+      },
+      "high": {
+        "price": 3280,
+        "quantity": 150,
+        "unit": "g",
+        "tradeState": "기름담금 참치캔(총 내용량)",
+        "sourceId": "dongwonmall-tuna-150"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Codex 웹 확인 (docs/05)",
+      "note": "150g × 12캔 = 1,800g"
+    },
+    {
+      "id": "mayo-wholesale",
+      "material": "마요네즈",
+      "matchNames": [
+        "마요네즈"
+      ],
+      "tradeState": "마요네즈",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 12190,
+        "quantity": 3.2,
+        "unit": "kg",
+        "tradeState": "마요네즈",
+        "sourceId": "danawa-mayo-3200"
+      },
+      "high": {
+        "price": 13600,
+        "quantity": 3.2,
+        "unit": "kg",
+        "tradeState": "마요네즈",
+        "sourceId": "newsway-mayo-3200"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude 웹 확인 (docs/05)",
+      "note": "거래 조건 미확인"
+    },
+    {
+      "id": "mayo-retail",
+      "material": "마요네즈",
+      "matchNames": [
+        "마요네즈"
+      ],
+      "tradeState": "마요네즈",
+      "basis": "소매",
+      "sourceType": "공공 소매",
+      "low": {
+        "price": 7295,
+        "quantity": 500,
+        "unit": "g",
+        "tradeState": "마요네즈",
+        "sourceId": "pricego-mayo-500"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Codex 웹 확인 (docs/05)"
+    },
+    {
+      "id": "laver-wholesale",
+      "material": "마른김",
+      "matchNames": [
+        "김",
+        "마른김"
+      ],
+      "tradeState": "마른김",
+      "basis": "도매",
+      "sourceType": "공공 도매",
+      "low": {
+        "price": 10200,
+        "quantity": 100,
+        "unit": "장",
+        "tradeState": "마른김",
+        "sourceId": "hankyung-laver-100"
+      },
+      "gramsPerUnit": {
+        "range": {
+          "low": 2.07,
+          "high": 2.86
+        },
+        "sourceId": "laver-sheet-weight"
+      },
+      "valueType": "추정",
+      "sourceCheck": "장당 중량: 사용자가 상품 페이지에서 확인 (2026-12-03). 가격의 마른김이 재래김·김밥김 중 무엇인지 미확인이라 두 종류의 범위(±10% 포함)를 모두 덮음",
+      "note": "가공김에 연결하면 '가공김 전체를 마른김으로 보는 대체 가정'이 된다 장당 2.07~2.86g = 재래김 230g×0.9 ~ 김밥김 260g×1.1 (100장 기준). 이전 값 2.0~2.2g은 출처 연결 오류로 폐기 / 자동 연결은 \"김\"만. 가공김 전체를 마른김으로 보는 대체 가정은 사용자가 직접 연결할 때만"
+    },
+    {
+      "id": "laver-retail",
+      "material": "마른김",
+      "matchNames": [
+        "김",
+        "마른김"
+      ],
+      "tradeState": "마른김",
+      "basis": "소매",
+      "sourceType": "공공 소매",
+      "low": {
+        "price": 1423,
+        "quantity": 10,
+        "unit": "장",
+        "tradeState": "마른김",
+        "sourceId": "kamis-retail-laver"
+      },
+      "gramsPerUnit": {
+        "range": {
+          "low": 2.07,
+          "high": 2.86
+        },
+        "sourceId": "laver-sheet-weight"
+      },
+      "valueType": "추정",
+      "sourceCheck": "장당 중량: 사용자가 상품 페이지에서 확인 (2026-12-03). 가격의 마른김이 재래김·김밥김 중 무엇인지 미확인이라 두 종류의 범위(±10% 포함)를 모두 덮음",
+      "note": "장당 2.07~2.86g = 재래김 230g×0.9 ~ 김밥김 260g×1.1 (100장 기준). 이전 값 2.0~2.2g은 출처 연결 오류로 폐기 / 자동 연결은 \"김\"만. 가공김 전체를 마른김으로 보는 대체 가정은 사용자가 직접 연결할 때만"
+    },
+    {
+      "id": "soyoil-wholesale",
+      "material": "콩기름",
+      "matchNames": [
+        "콩기름",
+        "대두유",
+        "콩식용유"
+      ],
+      "tradeState": "콩기름(대두유)",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 48930,
+        "quantity": 18,
+        "unit": "L",
+        "tradeState": "콩기름(대두유)",
+        "sourceId": "fs-soyoil-450990"
+      },
+      "high": {
+        "price": 54600,
+        "quantity": 18,
+        "unit": "L",
+        "tradeState": "콩기름(대두유)",
+        "sourceId": "fs-soyoil-971256"
+      },
+      "density": {
+        "range": {
+          "low": 0.919,
+          "high": 0.925
+        },
+        "sourceId": "codex-210-density"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "note": "페이지 규격란의 '18kg'은 쓰지 않고 Codex 비중으로 g 환산"
+    },
+    {
+      "id": "soyoil-retail",
+      "material": "콩기름",
+      "matchNames": [
+        "콩기름",
+        "대두유",
+        "콩식용유"
+      ],
+      "tradeState": "콩기름(대두유)",
+      "basis": "소매",
+      "sourceType": "소매 몰",
+      "low": {
+        "price": 4510,
+        "quantity": 1.8,
+        "unit": "L",
+        "tradeState": "콩기름(대두유)",
+        "sourceId": "dn-soyoil-1754865"
+      },
+      "density": {
+        "range": {
+          "low": 0.919,
+          "high": 0.925
+        },
+        "sourceId": "codex-210-density"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "high": {
+        "price": 4720,
+        "quantity": 1.8,
+        "unit": "L",
+        "tradeState": "콩기름(대두유)",
+        "sourceId": "dn-soyoil-1754865"
+      },
+      "note": "같은 페이지 열람 시점에 따라 최저가 4,510원·4,720원 (Claude·Codex 열람, 2026-12-03)"
+    },
+    {
+      "id": "sugar-wholesale",
+      "material": "설탕",
+      "matchNames": [
+        "설탕",
+        "백설탕",
+        "정백당"
+      ],
+      "tradeState": "백설탕",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 25500,
+        "quantity": 15,
+        "unit": "kg",
+        "tradeState": "백설탕",
+        "sourceId": "fs-sugar-730969"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외"
+    },
+    {
+      "id": "sugar-retail",
+      "material": "설탕",
+      "matchNames": [
+        "설탕",
+        "백설탕",
+        "정백당"
+      ],
+      "tradeState": "백설탕",
+      "basis": "소매",
+      "sourceType": "소매 몰",
+      "low": {
+        "price": 1910,
+        "quantity": 1,
+        "unit": "kg",
+        "tradeState": "백설탕",
+        "sourceId": "dn-sugar-1709709"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외"
+    },
+    {
+      "id": "salt-wholesale",
+      "material": "정제소금",
+      "matchNames": [
+        "정제소금",
+        "소금"
+      ],
+      "tradeState": "정제소금",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 5950,
+        "quantity": 3,
+        "unit": "kg",
+        "tradeState": "정제소금",
+        "sourceId": "fs-salt-459036"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "note": "페이지에는 소금 종류가 적혀 있지 않음 (검색 결과 제목 기준 정제소금)",
+      "substitution": "판매 페이지에 정제소금이라는 표기가 없음 (검색 결과 제목 기준)"
+    },
+    {
+      "id": "salt-retail",
+      "material": "정제소금",
+      "matchNames": [
+        "정제소금",
+        "소금"
+      ],
+      "tradeState": "꽃소금(정제소금 대체)",
+      "basis": "소매",
+      "sourceType": "소매 몰",
+      "low": {
+        "price": 1480,
+        "quantity": 1,
+        "unit": "kg",
+        "tradeState": "꽃소금",
+        "sourceId": "dn-salt-3602056"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "note": "소매 정제소금 대신 꽃소금 가격을 쓴 대체",
+      "substitution": "정제소금 소매가 대신 꽃소금(백설 꽃소금 1kg) 가격을 쓴 대체"
+    },
+    {
+      "id": "sesameoil-wholesale",
+      "material": "참기름",
+      "matchNames": [
+        "참기름"
+      ],
+      "tradeState": "참기름",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 16000,
+        "quantity": 1.8,
+        "unit": "L",
+        "tradeState": "참기름",
+        "sourceId": "fs-sesameoil-945077"
+      },
+      "density": {
+        "range": {
+          "low": 0.915,
+          "high": 0.924
+        },
+        "sourceId": "codex-210-density"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외"
+    },
+    {
+      "id": "sesameoil-retail",
+      "material": "참기름",
+      "matchNames": [
+        "참기름"
+      ],
+      "tradeState": "참기름",
+      "basis": "소매",
+      "sourceType": "소매 몰",
+      "low": {
+        "price": 8234,
+        "quantity": 320,
+        "unit": "mL",
+        "tradeState": "참기름",
+        "sourceId": "dn-sesameoil-434432"
+      },
+      "density": {
+        "range": {
+          "low": 0.915,
+          "high": 0.924
+        },
+        "sourceId": "codex-210-density"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "high": {
+        "price": 8503,
+        "quantity": 320,
+        "unit": "mL",
+        "tradeState": "참기름",
+        "sourceId": "dn-sesameoil-434432"
+      },
+      "note": "같은 페이지 열람 시점에 따라 최저가 8,234원·8,503원 (Claude·Codex 열람, 2026-12-03)"
+    },
+    {
+      "id": "perilla-wholesale",
+      "material": "들기름",
+      "matchNames": [
+        "들기름"
+      ],
+      "tradeState": "들기름",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 23000,
+        "quantity": 1.8,
+        "unit": "kg",
+        "tradeState": "들기름",
+        "sourceId": "fs-perilla-592597"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "note": "들기름 비중 출처가 없어 페이지 규격란의 1.8kg을 그대로 씀 (실제 중량은 더 작을 수 있음). 소매는 비중 출처가 없어 넣지 않음 / 같은 페이지를 2026-12-03 두 번 열었을 때 23,000원·24,400원으로 달라 범위로 기록 (Claude·Codex 열람)",
+      "high": {
+        "price": 24400,
+        "quantity": 1.8,
+        "unit": "kg",
+        "tradeState": "들기름",
+        "sourceId": "fs-perilla-592597"
+      },
+      "substitution": "들기름 비중 출처가 없어 판매 페이지 규격란의 1.8kg을 무게로 사용 (실제 무게는 더 작을 수 있음)"
+    },
+    {
+      "id": "milk-wholesale",
+      "material": "가당연유",
+      "matchNames": [
+        "가당연유",
+        "연유"
+      ],
+      "tradeState": "가당연유",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 4660,
+        "quantity": 500,
+        "unit": "g",
+        "tradeState": "연유",
+        "sourceId": "fs-milk-494371"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "note": "페이지에 '구매불가' 표시, 가당 여부 표기 없음 / 같은 페이지를 2026-12-03 두 번 열었을 때 4,660원·5,250원으로 달라 범위로 기록 (Claude·Codex 열람)",
+      "high": {
+        "price": 5250,
+        "quantity": 500,
+        "unit": "g",
+        "tradeState": "연유",
+        "sourceId": "fs-milk-494371"
+      },
+      "substitution": "판매 페이지에 가당 여부 표기가 없어 가당연유로 간주"
+    },
+    {
+      "id": "milk-retail",
+      "material": "가당연유",
+      "matchNames": [
+        "가당연유",
+        "연유"
+      ],
+      "tradeState": "가당연유",
+      "basis": "소매",
+      "sourceType": "소매 몰",
+      "low": {
+        "price": 5590,
+        "quantity": 500,
+        "unit": "g",
+        "tradeState": "연유",
+        "sourceId": "dn-milk-3242648"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "note": "페이지에 가당 여부 표기 없음",
+      "substitution": "판매 페이지에 가당 여부 표기가 없어 가당연유로 간주"
+    },
+    {
+      "id": "vinegar-wholesale",
+      "material": "발효식초",
+      "matchNames": [
+        "발효식초",
+        "양조식초",
+        "식초"
+      ],
+      "tradeState": "양조식초",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 17000,
+        "quantity": 18,
+        "unit": "kg",
+        "tradeState": "양조식초",
+        "sourceId": "fs-vinegar-449980"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외",
+      "note": "페이지 규격란의 18kg 사용. 소매는 확인 페이지가 404라 넣지 않음 / 같은 페이지를 2026-12-03 두 번 열었을 때 17,000원·19,400원으로 달라 범위로 기록 (Claude·Codex 열람)",
+      "high": {
+        "price": 19400,
+        "quantity": 18,
+        "unit": "kg",
+        "tradeState": "양조식초",
+        "sourceId": "fs-vinegar-449980"
+      }
+    },
+    {
+      "id": "sesame-wholesale",
+      "material": "참깨",
+      "matchNames": [
+        "참깨",
+        "볶음참깨",
+        "통깨"
+      ],
+      "tradeState": "볶음참깨",
+      "basis": "도매",
+      "sourceType": "B2B 몰",
+      "low": {
+        "price": 19970,
+        "quantity": 1,
+        "unit": "kg",
+        "tradeState": "볶음참깨",
+        "sourceId": "fs-sesame-18378"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외"
+    },
+    {
+      "id": "sesame-retail",
+      "material": "참깨",
+      "matchNames": [
+        "참깨",
+        "볶음참깨",
+        "통깨"
+      ],
+      "tradeState": "볶음참깨",
+      "basis": "소매",
+      "sourceType": "소매 몰",
+      "low": {
+        "price": 4462,
+        "quantity": 200,
+        "unit": "g",
+        "tradeState": "볶음참깨",
+        "sourceId": "dn-sesame-3622843"
+      },
+      "valueType": "추정",
+      "sourceCheck": "Claude가 페이지를 직접 열어 확인 (2026-12-03). 판매가 기준, 쿠폰·배송비 제외"
+    }
+  ]
+}

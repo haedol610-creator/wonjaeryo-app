@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "tableVersion": "2026-12-03.1",
+  "compiledAt": "2026-12-03",
+  "sources": [
+    { "id": "11st-tuna-solids", "title": "11번가 — 동원 라이트스탠다드 150g, 고형량 119g 표기", "url": "https://catalog.11st.co.kr/pc/372031214?sortCds=DLV_INCLUDE&poc=pc", "checkedAt": "2026-11-29", "sourceType": "소매 몰" }
+  ],
+  "entries": [
+    {
+      "id": "k-tuna-solids", "kind": "환산계수 k", "material": "참치", "fromState": "라벨의 참치(복합 원재료)", "toState": "기름담금 참치캔(총 내용량)", "basis": "공통",
+      "range": { "low": 1, "high": 1.2605 }, "unit": "g/g", "sourceId": "11st-tuna-solids", "valueType": "추정",
+      "note": "캔 전체(국물 포함)를 쓰면 k=1, 고형분만 쓰면 k=150/119≈1.2605. 어느 쪽인지 몰라 범위 (docs/02 2장, docs/05 1장)"
+    }
+  ]
+}
